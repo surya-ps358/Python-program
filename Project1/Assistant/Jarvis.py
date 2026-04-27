@@ -10,7 +10,7 @@ from time import sleep
 from bs4 import BeautifulSoup
 import pyautogui
 import threading
-from googletrans import Translator
+# from googletrans import Translator
 from deep_translator import GoogleTranslator
 
 
@@ -33,7 +33,7 @@ def wishMe(start):
             speak("Good Afternoon!")
         else:
             speak("Good Evening!")
-        speak("I am Rocky. Good to see you again.")
+        speak("I am Surya. Good to see you, how can i help you?.")
     else:
         speak("Goodbye sir")
         if hour >= 0 and hour < 12:
@@ -141,7 +141,7 @@ if __name__ == "__main__":
                     print(e)
 
         # ---------------------------- OPEN WEBSITES ----------------------------
-        elif "open youtube" in query:
+        elif "youtube" in query or "open youtube" in query or "play youtube" in query:
             speak("Opening YouTube")
             webbrowser.open("https://youtube.com")
 
@@ -153,8 +153,8 @@ if __name__ == "__main__":
             speak("Opening Amazon")
             webbrowser.open("https://amazon.in")
 
-        elif "open stackoverflow" in query:
-            speak("Opening StackOverflow")
+        elif "open stack overflow" in query:
+            speak("Opening Stack Overflow")
             webbrowser.open("https://stackoverflow.com")
 
         elif "open spotify" in query:
@@ -197,7 +197,7 @@ if __name__ == "__main__":
 
         # ---------------------------- CHAT RESPONSES ----------------------------
         elif "hello assistant" in query:
-            speak("Hello Pandurang Sambhaji Suryawanshi!")
+            speak("Hello Pandurang !")
 
         elif "how are you" in query:
             speak("I am doing great, thanks for asking!")
